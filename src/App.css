@@ -1,0 +1,55 @@
+:root {
+  --primary-bg: rgba(27, 61, 47, 1);
+  --primary-text: rgba(255, 253, 208, 1);
+  --box-shadow: rgba(72, 71, 56, 1);
+  --secondary: rgba(223, 159, 61, 0.5);
+  /* #fffdd0 */
+}
+
+body {
+  background-color: var(--primary-bg);
+  color: var(--primary-text);
+  max-width: 75%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+button {
+  border-radius: 1rem;
+  color: var(--primary-text);
+  background-color: var(--primary-bg);
+  margin: 0.5rem;
+}
+
+.post {
+  max-width: 50%;
+  border: 0.2rem solid var(--primary-text);
+  border-radius: 1rem;
+  padding: 0 0.5rem;
+  margin: 1rem auto;
+  text-align: start;
+}
+
+#comments {
+  display: inline-block;
+  border-bottom: 0.2rem solid var(--secondary);
+}
+
+.comment {
+  border: 0.2rem solid var(--secondary);
+  border-radius: 1rem;
+  padding: 0 0.5rem;
+  margin: 0.5rem 0;
+}
+
+#users {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.user {
+  border: 0.2rem solid var(--primary-text);
+  border-radius: 1rem;
+  padding: 0 0.5rem;
+  margin: 1rem;
+}
